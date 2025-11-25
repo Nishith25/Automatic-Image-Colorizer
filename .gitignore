@@ -22,3 +22,4 @@ venv311/
 outputs/
 AutoImageColorizerData/
 
+*.dmg
