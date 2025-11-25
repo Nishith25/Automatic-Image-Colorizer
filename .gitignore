@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# PyInstaller
+dist/
+build/
+*.spec
+
+# Virtual env
+venv/
+venv311/
+
+# macOS system files
+.DS_Store
+
+# Model files
+*.pth
+
+# Outputs
+outputs/
+AutoImageColorizerData/
+
